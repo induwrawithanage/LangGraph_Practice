@@ -4,7 +4,8 @@ from langchain.agents import tool, create_react_agent
 import datetime
 from langchain import hub
 from langchain_community.tools import TavilySearchResults
-
+from langchain_groq import ChatGroq
+# llm = ChatGroq(model="llama-3.1-8b-instant")
 load_dotenv()
 llm = ChatGoogleGenerativeAI(model="gemini-2.5-flash")
 
